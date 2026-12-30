@@ -1,6 +1,6 @@
 # Julian Iacoponi
 ### Master of Physics with Theoretical Physics, Software Engineer
-[Email](mailto:julian.iacoponi@gmail.com) | [ResearchGate](https://www.researchgate.net/profile/Julian_Iacoponi) | [GitHub](https://github.com/julianiacoponi)
+[Email](mailto:julian.iacoponi@gmail.com) | [ResearchGate](https://www.researchgate.net/profile/Julian_Iacoponi) | [GitHub](https://github.com/julianiacoponi) | [jhi.site](https://julianiacoponi.github.io/site/)
 - **Published study** on limits of resolution in displays.
 - **Master's thesis** deriving model for quantum transport in nanoelectromechanical systems.
 - **Python programmer**, cloud media videoconferencing software tester.
